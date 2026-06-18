@@ -1,0 +1,7 @@
+id = "one-dark-transparent-theme"
+name = "One Dark Transparent"
+version = "1.0.0"
+schema_version = 1
+authors = ["Ciugiu"]
+description = "One Dark for Zed with a transparent/blurred UI; syntax colors matched to the original Atom One Dark theme"
+repository = "https://github.com/Ciugiu/one-dark-transparent"
