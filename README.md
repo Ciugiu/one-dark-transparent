@@ -1,5 +1,7 @@
 # One Dark Transparent
 
+![Preview](./Preview.png)
+
 A [Zed](https://zed.dev) theme: the classic **One Dark** palette with a
 transparent / blurred UI.
 
